@@ -1,6 +1,7 @@
 import './globals.css'
 import type { Metadata, Viewport } from 'next'
 import { Analytics } from '@vercel/analytics/react'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 import { DM_Sans, Cormorant_Garamond, Italiana } from 'next/font/google'
 
 const dmSans = DM_Sans({
@@ -49,6 +50,7 @@ export default function RootLayout({
       <body>
         <div id="app-shell">{children}</div>
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   )
