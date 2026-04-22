@@ -1,5 +1,6 @@
 import './globals.css'
 import type { Metadata, Viewport } from 'next'
+import { Analytics } from '@vercel/analytics/react'
 import { DM_Sans, Cormorant_Garamond, Italiana } from 'next/font/google'
 
 const dmSans = DM_Sans({
@@ -47,6 +48,7 @@ export default function RootLayout({
     <html lang="en" className={`${dmSans.variable} ${cormorant.variable} ${italiana.variable} bg-background`}>
       <body>
         <div id="app-shell">{children}</div>
+        <Analytics />
       </body>
     </html>
   )
